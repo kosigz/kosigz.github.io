@@ -5,8 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Time It by Konstantin</title>
   <link href="https://fonts.googleapis.com/css2?family=Cabin+Sketch:wght@400;700&display=swap" rel="stylesheet">
-  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
   <style>
+    .icon { height: 1em; width: auto; fill: currentColor; vertical-align: -0.125em; }
+    .icon-lg { height: 1.25em; vertical-align: -0.225em; }
     * { margin: 0; padding: 0; box-sizing: border-box; }
 
     html, body {
@@ -370,6 +371,11 @@
       .rating-text { font-size: 38px; }
     }
   </style>
+  <style>
+    @view-transition { navigation: auto; }
+    ::view-transition-old(root), ::view-transition-new(root) { animation-duration: 0.25s; }
+    @media (prefers-reduced-motion: reduce) { @view-transition { navigation: none; } }
+  </style>
 </head>
 <body>
 
@@ -377,7 +383,7 @@
 
   <div class="page">
     <a href="games.html" class="back-link">
-      <i class="fa-solid fa-arrow-left"></i> back
+      <svg class="icon" viewBox="0 0 448 512" aria-hidden="true"><path d="M9.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.2 288 416 288c17.7 0 32-14.3 32-32s-14.3-32-32-32l-306.7 0L214.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg> back
     </a>
 
     <div class="game-wrap">
@@ -444,7 +450,7 @@
           <div class="rating-text" id="rating-text">sharp</div>
           <div class="best-line" id="best-line"></div>
           <button class="share-btn" id="share-btn" onclick="shareToX(event)">
-            <i class="fa-brands fa-x-twitter"></i> share
+            <svg class="icon" viewBox="0 0 512 512" aria-hidden="true"><path d="M389.2 48h70.6L305.6 224.2 487 464H345L233.7 318.6 106.5 464H35.8L200.7 275.5 26.8 48H172.4L272.9 180.9 389.2 48zM364.4 421.8h39.1L151.1 88h-42L364.4 421.8z"/></svg> share
           </button>
           <p class="hint">space &nbsp;·&nbsp; tap &nbsp;·&nbsp; click to adjust</p>
         </div>

@@ -5,8 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Konstantin's Travel Tracker</title>
   <link href="https://fonts.googleapis.com/css2?family=Cabin+Sketch:wght@400;700&display=swap" rel="stylesheet">
-  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
   <style>
+    .icon { height: 1em; width: auto; fill: currentColor; vertical-align: -0.125em; }
+    .icon-lg { height: 1.25em; vertical-align: -0.225em; }
     * { margin: 0; padding: 0; box-sizing: border-box; }
 
     html, body {
@@ -183,13 +184,18 @@
       margin-top: 14px;
     }
   </style>
+  <style>
+    @view-transition { navigation: auto; }
+    ::view-transition-old(root), ::view-transition-new(root) { animation-duration: 0.25s; }
+    @media (prefers-reduced-motion: reduce) { @view-transition { navigation: none; } }
+  </style>
 </head>
 <body>
 
   <div id="sky-overlay"></div>
 
   <div class="page">
-    <a href="index.html" class="back-link"><i class="fa-solid fa-arrow-left"></i> back</a>
+    <a href="index.html" class="back-link"><svg class="icon" viewBox="0 0 448 512" aria-hidden="true"><path d="M9.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.2 288 416 288c17.7 0 32-14.3 32-32s-14.3-32-32-32l-306.7 0L214.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg> back</a>
 
     <h1>Konstantin's Travel Tracker</h1>
 
